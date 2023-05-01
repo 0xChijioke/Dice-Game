@@ -9,5 +9,8 @@ node_modules
 !.yarn/sdks
 !.yarn/versions
 .eslintcache
-.vscode/**
 .DS_Store
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+config.bat
